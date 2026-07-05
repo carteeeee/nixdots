@@ -7,6 +7,10 @@
   };
   users.groups.carter = {};
 
+  nix.settings = {
+    trusted-users = ["carter"];
+  };
+
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
