@@ -87,6 +87,7 @@ in {
       fontforge-gtk
       gimp
       libreoffice
+      orca-slicer
       pwvucontrol
       swayosd
       vlc

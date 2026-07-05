@@ -20,11 +20,6 @@ in {
       allow-import-from-derivation = true;
     };
 
-    # ugh
-    nixpkgs.config.permittedInsecurePackages = [
-      "pnpm-10.29.2"
-    ];
-
     nixpkgs.config.allowUnfree = true;
     
     networking.networkmanager.enable = true;
