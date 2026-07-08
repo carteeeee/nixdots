@@ -31,6 +31,7 @@ in {
       hyfetch
 
       # utilities
+      btop
       fd
       ffmpeg
       killall

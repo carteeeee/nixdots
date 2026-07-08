@@ -86,6 +86,7 @@ in {
       blender
       fontforge-gtk
       gimp
+      gsettings-desktop-schemas
       libreoffice
       orca-slicer
       pwvucontrol

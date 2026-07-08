@@ -11,28 +11,19 @@ in {
   config = mkIf config'.printers.enable {
     services.printing = {
       enable = true;
-      drivers = with pkgs; [
-        cups-filters
-        cups-browsed
-      ];
-    };
-
-    services.avahi = {
-      enable = true;
-      nssmdns4 = true;
-      openFirewall = true;
+      drivers = [ pkgs.hplip ];
     };
 
     hardware.printers = {
       ensurePrinters = [
         {
-          name = "HP174C9E";
+          name = "the";
           location = "home";
-          deviceUri = "ipp://192.168.1.173:631/ipp/print";
-          model = "everywhere";
+          deviceUri = "hp:/net/Smart_Tank_7000_series?ip=192.168.1.173";
+          model = "HP/hp-smart_tank_7000_series.ppd.gz";
         }
       ];
-      ensureDefaultPrinter = "HP174C9E";
+      ensureDefaultPrinter = "the";
     };
   };
 }

@@ -37,6 +37,7 @@
         hex.enable = true;
         netman.enable = true;
         nix.enable = true;
+        mini-completion.enable = true;
         telescope.enable = true;
         web-devicons.enable = true;
 
@@ -68,6 +69,7 @@
         wq = ":wqa<CR>";
         ph = ":split<CR>";
         pv = ":vs<CR>";
+        t  = ":ter<CR>";
         h  = ":wincmd h<CR>";
         j  = ":wincmd j<CR>";
         k  = ":wincmd k<CR>";

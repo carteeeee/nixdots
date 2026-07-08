@@ -21,8 +21,12 @@ in {
   };
 
   config = mkIf (config.meow.desktop.enable && config.meow.desktop.niri.enable) {
-    xdg.portal.config = {
-      common."org.freedesktop.impl.portal.OpenURI" = ["gtk"];
+    xdg.portal = {
+      enable = true;
+      xdgOpenUsePortal = true;
+      config = {
+        common.default = ["gtk"];
+      };
     };
 
     programs.niri.enable = true;

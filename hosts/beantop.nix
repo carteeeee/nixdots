@@ -27,6 +27,8 @@
     networkmanager.wifi.backend = "iwd";
   };
 
+  services.better-touchbar.enable = true;
+
   hardware = {
     # the peripheral firmware is "non-free [and] non-redistributable," so
     # i can't put it in my flake. thankfully, nix is awesome and has
@@ -37,8 +39,9 @@
       hash = "sha256-xiwgeX4qZsJ1A10kWvO/2p+6NjiH/ZsstRW1rNE91CA=";
       message = "nix-store --add-fixed sha256 --recursive /boot/asahi";
     };
-    apple.touchBar = {
+    /*apple.touchBar = {
       enable = true;
+      package = inputs.better-touchbar.packages.aarch64-linux.default;
       package = pkgs.tiny-dfr;
       settings = {
         EnablePixelShift = true;
@@ -56,7 +59,7 @@
           { Icon = "volume_up";       Action = ["LeftMeta" "F12"]; }
         ];
       };
-    };
+    };*/
   };
 
   boot = {

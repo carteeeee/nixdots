@@ -24,6 +24,8 @@
     nixvim.url = "github:nix-community/nixvim";
     
     catppuccin.url = "github:catppuccin/nix";
+
+    better-touchbar.url = "github:carteeeee/better-touchbar";
   };
 
   outputs = {nixpkgs, ...} @ inputs: {
@@ -42,6 +44,7 @@
       ];
       beantop = [
         inputs.nixos-apple-silicon.nixosModules.apple-silicon-support
+        inputs.better-touchbar.nixosModules.better-touchbar
         ./hosts/beantop.nix
       ];
     };
