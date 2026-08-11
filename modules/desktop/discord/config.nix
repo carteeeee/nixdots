@@ -2,9 +2,41 @@
   meow.desktop.discord = {
     quickCss = ''
       @import url("https://catppuccin.github.io/discord/dist/catppuccin-mocha-mauve.theme.css");
+      
       /* hide gift button, courtesy of thunder :3 */
       button[aria-label="Send a gift"] {
-          display: none;
+        display: none;
+      }
+
+      /* fun animations for infinite whimsy */
+      @keyframes hue-anim {
+        0%   {filter: hue-rotate(0);}
+        50%  {filter: hue-rotate(180deg);}
+        100% {filter: hue-rotate(360deg);}
+      }
+      
+      @keyframes rotate-anim {
+        0%   {transform: rotate3d(1, 1, 1, 0);}
+        50%  {transform: rotate3d(1, 1, 1, 180deg);}
+        100% {transform: rotate3d(1, 1, 1, 360deg);}
+      }
+      
+      @keyframes move-anim {
+        0%   {transform: translateX(-3px);}
+        50%  {transform: translateX( 3px);}
+        100% {transform: translateX(-3px);}
+      }
+      
+      .username_c19a55:not(.usernameColorOnName_c19a55) {
+        animation: hue-anim 4s linear infinite !important;
+      }
+      
+      .avatar_c19a55 {
+        animation: rotate-anim 4s linear infinite !important;
+      }
+      
+      .messageContent_c19a55 {
+        animation: move-anim 4s ease-in-out infinite !important;
       }
     '';
 

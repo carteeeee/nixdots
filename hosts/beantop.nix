@@ -30,14 +30,17 @@
   services.better-touchbar.enable = true;
 
   hardware = {
-    # the peripheral firmware is "non-free [and] non-redistributable," so
-    # i can't put it in my flake. thankfully, nix is awesome and has
-    # requireFile :3. thanks apple /s
-    asahi.peripheralFirmwareDirectory = pkgs.requireFile {
-      name = "asahi";
-      hashMode = "recursive";
-      hash = "sha256-xiwgeX4qZsJ1A10kWvO/2p+6NjiH/ZsstRW1rNE91CA=";
-      message = "nix-store --add-fixed sha256 --recursive /boot/asahi";
+    asahi = {
+      enable = true;
+      # the peripheral firmware is "non-free [and] non-redistributable," so
+      # i can't put it in my flake. thankfully, nix is awesome and has
+      # requireFile :3. thanks apple /s
+      peripheralFirmwareDirectory = pkgs.requireFile {
+        name = "vendorfw";
+        hashMode = "recursive";
+        hash = "sha256-dfTjofUN9BERFsa1SRc7j0ctBq3iu/r0WosZeXZn3Lk=";
+        message = "nix-store --add-fixed sha256 --recursive /boot/vendorfw \n nix hash path --algo sha256 /boot/vendorfw";
+      };
     };
     /*apple.touchBar = {
       enable = true;
