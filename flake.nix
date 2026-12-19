@@ -14,7 +14,7 @@
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
-    nixos-apple-silicon.url = "github:nix-community/nixos-apple-silicon";
+    nixos-apple-silicon.url = "github:nix-community/nixos-apple-silicon/f92ecad322f43c687448bd4bac9fc533848ef6bb";
 
     home-manager = {
       url = "github:nix-community/home-manager";

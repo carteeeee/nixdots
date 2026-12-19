@@ -84,7 +84,6 @@ in {
 
     environment.systemPackages = with pkgs; [
       blender
-      fontforge-gtk
       gimp
       gsettings-desktop-schemas
       libreoffice
@@ -94,13 +93,13 @@ in {
       vlc
       xwayland-satellite
 
-      (prismlauncher.override {
+      /*(prismlauncher.override {
         jdks = [
           zulu
           zulu8
           zulu17
         ];
-      })
+      })*/ # broken rn
     ];
   };
 }

@@ -39,7 +39,7 @@
         name = "vendorfw";
         hashMode = "recursive";
         hash = "sha256-dfTjofUN9BERFsa1SRc7j0ctBq3iu/r0WosZeXZn3Lk=";
-        message = "nix-store --add-fixed sha256 --recursive /boot/vendorfw \n nix hash path --algo sha256 /boot/vendorfw";
+        message = "nix-store --add-fixed sha256 --recursive /boot/vendorfw\nnix hash path --algo sha256 /boot/vendorfw";
       };
     };
     /*apple.touchBar = {
