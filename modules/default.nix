@@ -39,7 +39,7 @@ in {
     boot = {
       #initrd.systemd.enable = true;
       #initrd.verbose = false;
-      loader.timeout = 0;
+      loader.timeout = 1;
 
       plymouth = {
         enable = true;
